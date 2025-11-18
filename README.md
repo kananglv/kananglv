@@ -1,4 +1,4 @@
-## In order to run the code, the GermanCreditData.xlsx should be uploaded in ipynb file and the codes their can be run in consequent order.
+## In order to run the code, the GermanCreditData.xlsx should be uploaded in ipynb file and the codes their can be run in consequential order.
 
 <!--
 **kananglv/kananglv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
